@@ -17,3 +17,9 @@ nvm install 18
 #Check version
 nvm current
 ```
+
+# Install Dependencies
+```
+#In the proyect
+npm install
+```
